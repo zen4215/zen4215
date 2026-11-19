@@ -4,6 +4,5 @@ Welcome! I'm zen4215, a software engineering student.
 
 ## Currently Leaning
 
-- C++, Rust
-- Embeded Software
-
+- Embedded Software
+- Web frontend
